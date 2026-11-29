@@ -1,4 +1,3 @@
-
 :root {
     --dark: #252724;
     --muted: #777b73;
@@ -960,4 +959,74 @@ h2 em {
         width: 100%;
         order: 3;
     }
+}
+
+/* READABILITY UPGRADE (merged): larger text, darker muted colour, button wrap */
+
+:root {
+    --muted: #5f635b;
+    --accent: #7d6850;
+}
+
+.hero-buttons {
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    font-size: 13px;
+}
+
+.section-label,
+.availability,
+.hero-meta,
+.photo-label,
+.photo-caption,
+.eyebrow,
+.dev-top,
+.category-heading small,
+.project-info small,
+.certificate-row small,
+.education-row small,
+.activity-row small {
+    font-size: 11px;
+}
+
+.tags span,
+.skill-list span {
+    font-size: 11px;
+}
+
+.hero-content > p,
+.about-text p,
+.projects-intro p {
+    font-size: 15px;
+}
+
+.project-card > p,
+.development-card p,
+.education-row p,
+.certificate-row p,
+.activity-row p {
+    font-size: 14px;
+}
+
+.figma-link,
+.text-link,
+.primary-button,
+.secondary-button,
+.nav-button {
+    font-size: 12px;
+}
+
+.contact-details a {
+    font-size: 15px;
+}
+
+.contact-section small {
+    color: #d2bca0;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
 }
